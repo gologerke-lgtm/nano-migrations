@@ -1,0 +1,11 @@
+{
+  "name": "nano-migrations",
+  "version": "1.0.0",
+  "description": "Zero-dependency schema & data migration runner with SHA-256 checksum verification and rollback support",
+  "main": "src/migrator.js",
+  "bin": { "nano-migrate": "bin/cli.js" },
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "keywords": ["migrations", "schema", "database", "checksum", "rollback", "zero-dependency"],
+  "license": "MIT",
+  "engines": { "node": ">=20.0.0" }
+}
